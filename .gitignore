@@ -1,0 +1,8 @@
+# Binaries
+netpulse
+*.o
+*.out
+
+# IDE configs
+.vscode/
+.idea/
